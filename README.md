@@ -112,16 +112,10 @@ Aplicaciones enfocadas en lógica de programación, automatización y resolució
 
 ## 📫 Contacto
 
-<div align="center">
-
-<a href="https://www.instagram.com/gadisll">
-<img src="https://img.shields.io/badge/Instagram-@gadisll-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
 <br><br>
 
-<a href="https://wa.me/51955249896">
-<img src="https://img.shields.io/badge/WhatsApp-955249896-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<a href="https://wa.me/51949782442">
+<img src="https://img.shields.io/badge/WhatsApp-923528190-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 </div>
