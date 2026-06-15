@@ -110,18 +110,6 @@ Aplicaciones enfocadas en lógica de programación, automatización y resolució
 
 ---
 
-## 📫 Contacto
-
-<br><br>
-
-<a href="https://wa.me/51949782442">
-<img src="https://img.shields.io/badge/WhatsApp-923528190-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-</div>
-
----
-
 <div align="center">
 
 # 🚀 Gracias por visitar mi perfil
