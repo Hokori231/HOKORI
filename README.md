@@ -2,14 +2,14 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0f172a,25:1e3a8a,50:2563eb,75:7c3aed,100:db2777&text=GadiSLL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0f172a,25:1e3a8a,50:2563eb,75:7c3aed,100:db2777&text=HoKoRi&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40"/>
 
 
-# 👋 Hola, soy Gadiel Yerao Sanchez Llanos
+# 👋 Hola, soy Jeanlee Joshi Ariza Romero
 
 ### 💻 Estudiante de Ingeniería de Sistemas | Futuro Software Developer 🚀
 
-<img src="https://komarev.com/ghpvc/?username=GadiSLL&label=Visitas%20al%20perfil&color=blueviolet&style=for-the-badge" alt="GadiSLL" />
+<img src="https://komarev.com/ghpvc/?username=HoKoRi&label=Visitas%20al%20perfil&color=blueviolet&style=for-the-badge" alt="HoKoRi" />
 
 </div>
 
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Hola%2C+soy+Gadiel+Sanchez;Estudiante+de+Ingenieria+de+Sistemas;Java+Developer;Python+Developer;Desarrollo+Web;Sin+dolor+no+hay+gloria)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Hola%2C+soy+Jeanlee+Ariza;Estudiante+de+Ingenieria+de+Sistemas;Java+Developer;Python+Developer;Desarrollo+Web;Sin+dolor+no+hay+gloria)](https://git.io/typing-svg)
 
 </div>
 
@@ -31,8 +31,6 @@
 
 💻 Apasionado por la programación, la tecnología y el desarrollo de software.
 
-🤖 Desarrollador del proyecto **StockBot**.
-
 🚀 Aprendiendo constantemente nuevas tecnologías para fortalecer mis habilidades.
 
 🌱 Actualmente mejorando mis conocimientos en **Java, Python y Desarrollo Web**.
@@ -45,7 +43,7 @@
 
 <div align="center">
 
-# "Sin dolor no hay gloria."
+# "No pain no gain."
 
 </div>
 
@@ -71,9 +69,6 @@
 
 ## 🚀 Proyectos Destacados
 
-### 🤖 StockBot
-Sistema de gestión de inventario desarrollado en **Java** que permite registrar productos, controlar stock, buscar artículos y gestionar almacenes de forma sencilla.
-
 ### 🌐 Desarrollo Web
 Proyectos realizados con **HTML5, CSS3 y JavaScript** para fortalecer mis habilidades en desarrollo web.
 
@@ -86,9 +81,9 @@ Aplicaciones enfocadas en lógica de programación, automatización y resolució
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=GadiSLL&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HoKoRi&show_icons=true&theme=tokyonight"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GadiSLL&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoKoRi&layout=compact&theme=tokyonight"/>
 
 </div>
 
@@ -98,7 +93,7 @@ Aplicaciones enfocadas en lógica de programación, automatización y resolució
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GadiSLL&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HoKoRi&theme=tokyo-night"/>
 
 </div>
 
@@ -137,7 +132,7 @@ Aplicaciones enfocadas en lógica de programación, automatización y resolució
 
 # 🚀 Gracias por visitar mi perfil
 
-### 💡 Cada línea de código es una oportunidad para aprender algo nuevo.
+### 💡 si puedes imaginarlo puedes programarlo
 
 ⭐ No olvides seguir mis proyectos y dejar una estrella si te gustan.
 
