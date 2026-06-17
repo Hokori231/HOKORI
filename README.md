@@ -1,15 +1,11 @@
-
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0f172a,25:1e3a8a,50:2563eb,75:7c3aed,100:db2777&text=HoKoRi&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0f172a,25:1e3a8a,50:2563eb,75:7c3aed,100:db2777&text=Hokori&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40"/>
 
 # 👋 Hola, soy Jeanlee Joshi Ariza Romero
+### 🛠️ Systems Engineering Student | Future Software Engineer
 
-### 💻 Estudiante de Ingeniería de Sistemas | Futuro Software Developer 🚀
-
-<img src="https://komarev.com/ghpvc/?username=HoKoRi&label=Visitas%20al%20perfil&color=blueviolet&style=for-the-badge" alt="HoKoRi" />
+<img src="https://komarev.com/ghpvc/?username=Hokori&label=Visitas%20al%20perfil&color=blueviolet&style=for-the-badge" alt="Hokori" />
 
 </div>
 
@@ -17,7 +13,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Hola%2C+soy+Jeanlee+Ariza;Estudiante+de+Ingenieria+de+Sistemas;Java+Developer;Python+Developer;Desarrollo+Web;Sin+dolor+no+hay+gloria)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Construyendo+las+bases+del+ma%C3%B1ana;Java+%26+Python+Developer;Desarrollo+Web+Estructurado;Sin+dolor+no+hay+gloria)](https://git.io/typing-svg)
 
 </div>
 
@@ -25,17 +21,12 @@
 
 ## 👨‍💻 Sobre mí
 
-🎓 Estudiante de **Ingeniería de Sistemas** en la **Universidad Autónoma del Perú**.
+> "El software es una gran combinación entre arte e ingeniería." 
 
-📚 Actualmente cursando el **Primer Ciclo**.
-
-💻 Apasionado por la programación, la tecnología y el desarrollo de software.
-
-🚀 Aprendiendo constantemente nuevas tecnologías para fortalecer mis habilidades.
-
-🌱 Actualmente mejorando mis conocimientos en **Java, Python y Desarrollo Web**.
-
-🎯 Mi objetivo es convertirme en un desarrollador profesional y crear soluciones innovadoras.
+*   🎓 **Académico:** Estudiante de **Ingeniería de Sistemas** en la **Universidad Autónoma del Perú** (Cursando actualmente el 1° Ciclo).
+*   🧠 **Enfoque actual:** Sentando bases sólidas en Algoritmia, Estructuras de Datos y Lógica de Programación.
+*   🚀 **Filosofía:** Apasionado por la automatización de procesos, la optimización de sistemas y la resolución de problemas mediante código limpio.
+*   🌱 **Stack en expansión:** Profundizando en POO (Programación Orientada a Objetos) con **Java**, scripting eficiente en **Python** y maquetación web estándar.
 
 ---
 
@@ -43,82 +34,79 @@
 
 <div align="center">
 
-# "No pain no gain."
+### 🎯 *"No pain, no gain. No code, no glory."*
 
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:db2777,50:7c3aed,100:2563eb"/>
 
-## 🛠️ Tecnologías y Herramientas
+## 🛠️ Tech Stack & Herramientas de Ingeniería
+
+Para construir sistemas robustos y escalables, divido mis herramientas por su propósito en el ciclo de vida del desarrollo:
+
+| Categoría | Tecnologías y Herramientas |
+| :--- | :--- |
+| **Lenguajes de Programación** | <img src="https://skillicons.dev/icons?i=java,python" /> |
+| **Frontend & Web Core** | <img src="https://skillicons.dev/icons?i=html,css,js" /> |
+| **Control de Versiones & IDEs** | <img src="https://skillicons.dev/icons?i=git,github,vscode" /> |
+
+*(Alineado con buenas prácticas de control de versiones y estándares modernos).*
+
+---
+
+## 🚀 Repositorios y Arquitectura de Proyectos
+
+### 🌐 Desarrollo Web Estructurado
+*Diseño de interfaces limpias aplicando estándares semánticos (HTML5) y estilos modernos (CSS3/JS).*
+*   [Ver proyectos web ↗️](#)
+
+### 🐍 Algoritmia y Lógica con Python
+*Scripts enfocados en la resolución de problemas complejos, estructuras de control y automatización básica.*
+*   [Ver scripts de Python ↗️](#)
+
+### ☕ Fundamentos de Programación con Java
+*Consolidando conceptos de tipado fuerte, POO y lógica algorítmica empresarial.*
+*   [Ver códigos de Java ↗️](#)
+
+---
+
+## 📊 Métricas de Rendimiento (GitHub Stats)
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js,git,github,vscode" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hokori&show_icons=true&theme=tokyonight&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hokori&layout=compact&theme=tokyonight"/>
 
-<br><br>
+</div>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+---
+
+## 📈 Flujo de Integración Continuas (Actividad)
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hokori&theme=tokyo-night"/>
 
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:2563eb,50:7c3aed,100:db2777"/>
 
-## 🚀 Proyectos Destacados
+## 🎯 System Objectives (Roadmap 2026)
 
-### 🌐 Desarrollo Web
-Proyectos realizados con **HTML5, CSS3 y JavaScript** para fortalecer mis habilidades en desarrollo web.
-
-### 🐍 Python Projects
-Aplicaciones enfocadas en lógica de programación, automatización y resolución de problemas.
-
----
-
-## 📊 Estadísticas de GitHub
+- [ ] ☕ Dominar los pilares de la Programación Orientada a Objetos (POO) en Java.
+- [ ] 🐍 Desarrollar scripts automatizados de nivel intermedio usando Python.
+- [ ] 🌐 Integrar bases de datos relacionales básicas en proyectos web.
+- [ ] 🐙 Mantener un flujo de trabajo profesional usando Git (Gitflow básico).
+- [ ] 📚 Culminar con éxito y excelencia el año académico en la UA.
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HoKoRi&show_icons=true&theme=tokyonight"/>
+# 🚀 Gracias por auditar mi perfil
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HoKoRi&layout=compact&theme=tokyonight"/>
+### 💡 *"Si puedes imaginarlo, puedes programarlo; si puedes estructurarlo, puedes escalarlo."*
 
-</div>
-
----
-
-## 📈 Actividad
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HoKoRi&theme=tokyo-night"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:db2777,50:7c3aed,100:2563eb"/>
-
-## 🎯 Objetivos 2026
-
-- 🚀 Mejorar mis habilidades en Java.
-- 🐍 Aprender más sobre Python.
-- 🌐 Crear proyectos web más completos.
-- 🤝 Contribuir a proyectos Open Source.
-- 💼 Conseguir experiencia profesional en desarrollo de software.
-- 📚 Continuar creciendo como Ingeniero de Sistemas.
-
----
-
-<div align="center">
-
-# 🚀 Gracias por visitar mi perfil
-
-### 💡 si puedes imaginarlo puedes programarlo
-
-⭐ No olvides seguir mis proyectos y dejar una estrella si te gustan.
+⭐ Si encuentras útil mi código, ¡un "Follow" o una estrella en mis repositorios es bienvenido!
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:0f172a,25:1e3a8a,50:2563eb,75:7c3aed,100:db2777"/>
 
 </div>
-
